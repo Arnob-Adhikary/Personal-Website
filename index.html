@@ -129,20 +129,26 @@
                             <span class="badge badge-live">In progress</span>
                             <span>Independent research · with two colleagues from BECM, KUET</span>
                         </div>
-                        <h3>Multimodal Semantic Enrichment of As-Built BIM Through Attribute-Aware Asset Recognition and Inspection-Schedule Matching</h3>
+                        <h3>Automated Semantic Enrichment of As-Built BIM with Fire Safety Equipment: Linking Laser-Scan Detections to Inspection Schedules through Space Topology</h3>
                         <p>
-                            Facility managers need as-built BIM models that show where fire-safety assets are, what they are,
-                            and whether they agree with the inspection records. My research adds fire-safety assets to existing
-                            as-built BIM by combining two sources of evidence: <strong>laser-scan panoramas</strong> and
-                            <strong>inspection schedules</strong>.
+                            I designed and lead a two-stage framework that detects fire-safety assets in 360&deg;
+                            reality-capture imagery, locates them in the point cloud, and enriches the matching objects in
+                            the as-built BIM (IFC) with data from <strong>inspection schedules</strong>.
                         </p>
+                        <dl class="rs-metrics">
+                            <div><dt>1,715</dt><dd>images in FSE-360, a new 12-class dataset</dd></div>
+                            <div><dt>0.61</dt><dd>mask mAP50&ndash;95 on unseen buildings</dd></div>
+                            <div><dt>99%</dt><dd>extinguisher-type accuracy</dd></div>
+                            <div><dt>~95%</dt><dd>exit-sign direction accuracy</dd></div>
+                        </dl>
                         <ul class="ticks">
-                            <li><strong>Attribute-aware recognition.</strong> Identifies not only the asset type but also the attributes inspectors care about, such as extinguisher agent type and exit-sign direction.</li>
-                            <li><strong>From images to 3D.</strong> Detections in 360&deg; panoramas are mapped onto the registered point cloud and combined across scan stations to locate each asset reliably.</li>
-                            <li><strong>Matching to records.</strong> Assets are matched to inspection-schedule entries by type, attribute and space, then written into the IFC model with their source data. Anything unmatched becomes an audit list.</li>
+                            <li><strong>New dataset.</strong> Built FSE-360 (1,715 images, 2,234 instances) from 360&deg; video captured in 10+ Dutch buildings, and merged it with public datasets to add classes.</li>
+                            <li><strong>Detection that generalizes.</strong> Trained YOLO26 segmentation models on a split held out by location, plus sub-classifiers for extinguisher type (DINOv2 probe) and exit-sign arrow direction (CNN), all evaluated with grouped cross-validation.</li>
+                            <li><strong>Linking to schedules.</strong> Developing an LLM-based zero-shot extraction pipeline with an IFC-aligned schema, benchmarked on 30 real contractor inspection schedules, that links records to BIM objects through IfcSpace topology and bipartite graph matching.</li>
+                            <li><strong>End-to-end validation.</strong> Testing the full pipeline on a 137-station terrestrial laser scan of a hotel against a manually built point-level ground truth of 114 objects.</li>
                         </ul>
                         <ul class="tags">
-                            <li>Python</li><li>Computer vision</li><li>Instance segmentation</li><li>Point clouds</li><li>LLM document extraction</li><li>Graph matching</li><li>IFC / BIM</li>
+                            <li>Python</li><li>YOLO26</li><li>DINOv2</li><li>Instance segmentation</li><li>Point clouds</li><li>LLMs</li><li>Graph matching</li><li>IFC / BIM</li>
                         </ul>
                     </div>
                     <figure class="rs-figure">
@@ -163,7 +169,7 @@
                         </div>
                         <div class="flow-merge" aria-hidden="true"></div>
                         <ol class="flow-out">
-                            <li><i class='bx bx-git-compare'></i><div><strong>Asset&ndash;record matching</strong><span>By type, attribute and space</span></div></li>
+                            <li><i class='bx bx-git-compare'></i><div><strong>Asset&ndash;record matching</strong><span>Through IfcSpace topology and graph matching</span></div></li>
                             <li class="flow-final"><i class='bx bx-buildings'></i><div><strong>Enriched as-built BIM</strong><span>IFC assets with provenance, plus an audit list</span></div></li>
                         </ol>
                         <figcaption><strong>Fig. 1</strong> Simplified research overview</figcaption>

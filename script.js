@@ -89,4 +89,12 @@ if (lightbox) {
     });
 }
 
+// Point cloud / model comparison sliders (projects page)
+document.querySelectorAll('.compare').forEach(compare => {
+    const range = compare.querySelector('input');
+    const update = () => compare.style.setProperty('--pos', range.value + '%');
+    range.addEventListener('input', update);
+    update();
+});
+
 document.querySelectorAll('#year').forEach(el => el.textContent = new Date().getFullYear());
