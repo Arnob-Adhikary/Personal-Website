@@ -4,467 +4,159 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arnob Adhikary | BIM, Reality Capture & Digital Twins</title>
-    <meta name="description" content="Arnob Adhikary is a BIM Coordinator and prospective graduate researcher working on Scan-to-BIM, LiDAR, and AI-driven semantic enrichment of as-built BIM for facility management.">
-    <meta property="og:title" content="Arnob Adhikary | BIM, Reality Capture & Digital Twins">
-    <meta property="og:description" content="Prospective MS/PhD researcher in Scan-to-BIM, LiDAR, and AI for facility management.">
+    <title>Arnob Adhikary</title>
+    <meta name="description" content="Arnob Adhikary is a BIM Coordinator applying for graduate research positions. His research uses computer vision on laser-scan data to enrich as-built BIM models.">
+    <meta property="og:title" content="Arnob Adhikary">
+    <meta property="og:description" content="BIM Coordinator applying for funded MS and PhD positions. Research on semantic enrichment of as-built BIM from laser scans.">
     <meta property="og:image" content="images/work/sneek-revit.jpg">
-    <meta name="theme-color" content="#7A1235">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237A1235'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+    <meta name="theme-color" content="#8A1538">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238A1538'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=3">
     <script src="analytics.js"></script>
 </head>
 
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="topbar">
-        <div class="container topbar-inner">
-            <a href="index.html" class="logo"><span>A</span>rnob Adhikary</a>
-            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navbar">
-                <i class='bx bx-menu'></i>
-            </button>
-            <nav class="navbar" id="navbar">
-                <a href="#research">Research</a>
-                <a href="#experience">Experience</a>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="index.html" class="site-name">Arnob Adhikary</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="research.html">Research</a>
                 <a href="projects.html">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-                <a href="downloads/Arnob_Adhikary_CV.pdf" class="nav-cta" target="_blank" rel="noopener"><i class='bx bx-download'></i> CV</a>
+                <a href="cv.html">CV</a>
             </nav>
         </div>
     </header>
 
-    <main id="main">
-        <!-- HERO -->
-        <section class="hero" id="home">
-            <div class="container hero-grid">
-                <div class="hero-text">
-                    <p class="status-pill"><span class="dot"></span> Seeking funded MS / PhD research positions</p>
-                    <h1>Arnob Adhikary</h1>
-                    <p class="hero-lede">I turn reality-capture data into intelligent building models, and I want to make that process automatic.</p>
-                    <p class="hero-body">
-                        I'm a BIM Coordinator at HawarIT (Netherlands / Bangladesh), where I built the company's
-                        Scan-to-BIM workflow from the ground up. My independent research recognises fire-safety
-                        assets in laser scans and matches them to inspection records to enrich as-built BIM models.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="projects.html" class="btn btn-primary">View projects <i class='bx bx-right-arrow-alt'></i></a>
-                        <div class="social">
-                            <a href="mailto:adhi.arnob@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
-                            <a href="https://www.linkedin.com/in/arnob-adhikary-780625229/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                            <a href="https://github.com/Arnob-Adhikary" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                        </div>
-                    </div>
-                    <ul class="facts">
-                        <li><strong>170+</strong> projects delivered</li>
-                        <li><strong>20+</strong> specialists led</li>
-                        <li><strong>€280k+</strong> a year won through proposals</li>
-                    </ul>
-                </div>
-                <figure class="hero-portrait">
-                    <img src="images/work/portrait.jpg" alt="Portrait of Arnob Adhikary">
-                </figure>
-            </div>
-        </section>
-
-        <!-- RESEARCH INTERESTS -->
-        <section class="section section-tint" id="interests">
-            <div class="container interests-grid">
-                <div>
-                    <p class="eyebrow">Research interests</p>
-                    <h2>Digital tools for a safer, more resilient built environment</h2>
-                    <p class="muted">
-                        In industry I learned to capture and model the built environment with BIM, laser scanning and
-                        drones. In graduate school I want to combine these tools with AI and IoT sensing to tackle problems
-                        where better data protects people and assets: managing buildings once they are built, keeping
-                        construction sites safe, monitoring the health of structures, and managing flood and erosion risk.
-                    </p>
-                </div>
-                <div class="interest-groups">
-                    <div>
-                        <p class="interest-label">Methods &amp; tools</p>
-                        <ul class="chips">
-                            <li>Building Information Modeling (BIM)</li>
-                            <li>Digital Twins</li>
-                            <li>LiDAR</li>
-                            <li>UAV Photogrammetry</li>
-                            <li>Artificial Intelligence (AI)</li>
-                            <li>Computer Vision</li>
-                            <li>Large Language Models (LLMs)</li>
-                            <li>Internet of Things (IoT)</li>
-                            <li>AR / VR</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <p class="interest-label">Application areas</p>
-                        <ul class="chips chips-accent">
-                            <li>Facility Management</li>
-                            <li>Construction Safety</li>
-                            <li>Structural Health Monitoring</li>
-                            <li>Natural Hazard Monitoring</li>
-                            <li>Construction Automation</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- RESEARCH -->
-        <section class="section" id="research">
-            <div class="container">
-                <div class="section-head">
-                    <p class="eyebrow">Research experience</p>
-                    <h2>Research</h2>
-                </div>
-
-                <article class="rs-feature reveal">
-                    <div class="rs-text">
-                        <div class="research-meta">
-                            <span class="badge badge-live">In progress</span>
-                            <span>Independent research · with two colleagues from BECM, KUET</span>
-                        </div>
-                        <h3>Automated Semantic Enrichment of As-Built BIM with Fire Safety Equipment: Linking Laser-Scan Detections to Inspection Schedules through Space Topology</h3>
-                        <p>
-                            I designed and lead a two-stage framework that detects fire-safety assets in 360&deg;
-                            reality-capture imagery, locates them in the point cloud, and enriches the matching objects in
-                            the as-built BIM (IFC) with data from <strong>inspection schedules</strong>.
-                        </p>
-                        <dl class="rs-metrics">
-                            <div><dt>1,715</dt><dd>images in FSE-360, a new 12-class dataset</dd></div>
-                            <div><dt>0.61</dt><dd>mask mAP50&ndash;95 on unseen buildings</dd></div>
-                            <div><dt>99%</dt><dd>extinguisher-type accuracy</dd></div>
-                            <div><dt>~95%</dt><dd>exit-sign direction accuracy</dd></div>
-                        </dl>
-                        <ul class="ticks">
-                            <li><strong>New dataset.</strong> Built FSE-360 (1,715 images, 2,234 instances) from 360&deg; video captured in 10+ Dutch buildings, and merged it with public datasets to add classes.</li>
-                            <li><strong>Detection that generalizes.</strong> Trained YOLO26 segmentation models on a split held out by location, plus sub-classifiers for extinguisher type (DINOv2 probe) and exit-sign arrow direction (CNN), all evaluated with grouped cross-validation.</li>
-                            <li><strong>Linking to schedules.</strong> Developing an LLM-based zero-shot extraction pipeline with an IFC-aligned schema, benchmarked on 30 real contractor inspection schedules, that links records to BIM objects through IfcSpace topology and bipartite graph matching.</li>
-                            <li><strong>End-to-end validation.</strong> Testing the full pipeline on a 137-station terrestrial laser scan of a hotel against a manually built point-level ground truth of 114 objects.</li>
-                        </ul>
-                        <ul class="tags">
-                            <li>Python</li><li>YOLO26</li><li>DINOv2</li><li>Instance segmentation</li><li>Point clouds</li><li>LLMs</li><li>Graph matching</li><li>IFC / BIM</li>
-                        </ul>
-                    </div>
-                    <figure class="rs-figure">
-                        <div class="flow-lanes">
-                            <div class="lane">
-                                <p class="flow-label">Laser scans</p>
-                                <ol>
-                                    <li><i class='bx bx-target-lock'></i><div><strong>Attribute-aware recognition</strong><span>Assets and their attributes in 360&deg; panoramas</span></div></li>
-                                    <li><i class='bx bx-cube-alt'></i><div><strong>3D semantic mapping</strong><span>Fused across scan stations</span></div></li>
-                                </ol>
-                            </div>
-                            <div class="lane">
-                                <p class="flow-label">Inspection schedules</p>
-                                <ol>
-                                    <li><i class='bx bx-file'></i><div><strong>Schedule extraction</strong><span>Documents to structured records</span></div></li>
-                                </ol>
-                            </div>
-                        </div>
-                        <div class="flow-merge" aria-hidden="true"></div>
-                        <ol class="flow-out">
-                            <li><i class='bx bx-git-compare'></i><div><strong>Asset&ndash;record matching</strong><span>Through IfcSpace topology and graph matching</span></div></li>
-                            <li class="flow-final"><i class='bx bx-buildings'></i><div><strong>Enriched as-built BIM</strong><span>IFC assets with provenance, plus an audit list</span></div></li>
-                        </ol>
-                        <figcaption><strong>Fig. 1</strong> Simplified research overview</figcaption>
-                    </figure>
-                </article>
-
-                <article class="rs-entry reveal">
-                    <div class="rs-side">
-                        <span class="badge">Undergraduate thesis</span>
-                        <p>B.Sc., KUET</p>
-                        <p>Supervisor:<br> <strong>Md Shahriar Hossain</strong></p>
-                    </div>
-                    <div class="rs-body">
-                        <h3>Evaluation of Thermal Performance of a Wall-Integrated Evaporative Cooling System with Natural Ventilation in a Warm-Humid Climate</h3>
-                        <p>
-                            Evaluated how well a wall-integrated evaporative cooling system works in a humid climate. I simulated
-                            airflow and heat transfer in ANSYS Fluent (CFD) under a range of humidity and velocity conditions,
-                            then designed, built and tested physical micro-models to validate the simulations. The results
-                            showed a clear inverse relationship between cooling efficiency and ambient relative humidity.
-                        </p>
-                        <ul class="tags">
-                            <li>ANSYS Fluent</li><li>CFD</li><li>Experimental validation</li><li>Building physics</li>
-                        </ul>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- STRENGTHS -->
-        <section class="band" id="strengths">
-            <div class="container">
-                <p class="eyebrow">Why me</p>
-                <h2>What I bring to a research group</h2>
-                <ol class="band-grid">
-                    <li class="reveal">
-                        <span class="band-num">01</span>
-                        <h3>Automation &amp; code</h3>
-                        <p>Python, IfcOpenShell, Dynamo and FME scripts that replaced hours of manual modelling and QA in production.</p>
-                    </li>
-                    <li class="reveal">
-                        <span class="band-num">02</span>
-                        <h3>Reality-capture data</h3>
-                        <p>Hands-on with static and mobile LiDAR, UAV photogrammetry, GNSS/total-station survey, and survey-grade QA.</p>
-                    </li>
-                    <li class="reveal">
-                        <span class="band-num">03</span>
-                        <h3>Leading teams</h3>
-                        <p>Led multidisciplinary teams of up to 20+ specialists from proposal to delivery for EU clients.</p>
-                    </li>
-                    <li class="reveal">
-                        <span class="band-num">04</span>
-                        <h3>Proposal writing</h3>
-                        <p>Wrote technical proposals and tenders that secured over €280,000 in projects each year.</p>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section class="section section-tint" id="experience">
-            <div class="container">
-                <div class="section-head">
-                    <p class="eyebrow">Professional experience</p>
-                    <h2>Experience</h2>
-                </div>
-
-                <ol class="xp">
-                    <li class="xp-item reveal">
-                        <div class="xp-when">
-                            <span class="job-date">Dec 2023 – Present</span>
-                            <img src="images/logo_HIT-T.png" alt="HawarIT logo" class="xp-logo">
-                        </div>
-                        <div class="xp-body">
-                            <h3>BIM Coordinator</h3>
-                            <p class="job-org">HawarIT Limited · Netherlands / Bangladesh · Full time</p>
-                            <p class="xp-summary">
-                                Lead Scan-to-BIM and Digital Terrain Modelling delivery: 170+ projects with a multidisciplinary
-                                team of 20+ specialists, from client communication and proposals to final delivery.
-                            </p>
-                            <div class="xp-groups">
-                                <div>
-                                    <h4>Scan-to-BIM &amp; automation</h4>
-                                    <ul class="ticks">
-                                        <li>Standardized the company's Scan-to-BIM workflow, turning static LiDAR data into multidisciplinary LOD 300–400 Revit models for 100+ industrial and infrastructure clients.</li>
-                                        <li>Started workflow automation with custom Dynamo, IfcOpenShell (Python) and FME scripts that cut manual processing and modelling hours.</li>
-                                    </ul>
-                                </div>
-                                <div>
-                                    <h4>Geospatial mapping</h4>
-                                    <ul class="ticks">
-                                        <li>Processed Mobile Laser Scanning data for Amsterdam municipalities into DTM and planimetric maps at &lt;2 cm RMSE, using GCP-based matching and point-cloud classification.</li>
-                                        <li>Designed a UAV photogrammetry pipeline in Agisoft Metashape, producing georeferenced orthomosaics at 2 cm GSD for a land ministry project in Bangladesh.</li>
-                                    </ul>
-                                </div>
-                                <div>
-                                    <h4>Data management</h4>
-                                    <ul class="ticks">
-                                        <li>Directed drawing digitization and data management for the EU Joint Research Centre (JRC), Stichting Yuverta and Gemeente Utrecht.</li>
-                                    </ul>
-                                </div>
-                                <div>
-                                    <h4>Proposals &amp; clients</h4>
-                                    <ul class="ticks">
-                                        <li>Secured projects worth over €280,000 a year by writing technical proposals and managing key client relationships.</li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <a href="projects.html" class="text-link">See selected projects <i class='bx bx-right-arrow-alt'></i></a>
-                        </div>
-                    </li>
-
-                    <li class="xp-item reveal">
-                        <div class="xp-when">
-                            <span class="job-date">Mar 2020 – Dec 2020</span>
-                            <img src="images/logo_ideaMods-T.png" alt="ideaMods logo" class="xp-logo">
-                        </div>
-                        <div class="xp-body">
-                            <h3>Online Operation &amp; Marketing Coordinator</h3>
-                            <p class="job-org">ideaMods · Dhaka, Bangladesh · Part time</p>
-                            <ul class="ticks xp-list">
-                                <li>Built and deployed an automated order and inventory management system with Google Sheets and Google Apps Script.</li>
-                                <li>Ran all client-facing social channels, handled custom furniture orders and ran digital campaigns during the COVID-19 pandemic.</li>
-                            </ul>
-                        </div>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <!-- PROJECT AREAS -->
-        <section class="section" id="projects">
-            <div class="container">
-                <div class="section-head section-head-row">
-                    <div>
-                        <p class="eyebrow">Selected work</p>
-                        <h2>Three areas of practice</h2>
-                    </div>
-                    <a href="projects.html" class="btn btn-ghost">All project details <i class='bx bx-right-arrow-alt'></i></a>
-                </div>
-
-                <div class="area-grid">
-                    <a class="area-card reveal" href="projects.html#scan-to-bim">
-                        <div class="area-img"><img src="images/work/sneek-revit.jpg" alt="Revit model of the Krusrak bridge in Sneek" loading="lazy"></div>
-                        <div class="area-body">
-                            <span class="area-num">01</span>
-                            <h3>Scan to BIM</h3>
-                            <p>LiDAR point clouds converted into standardized LOD 300–400 BIM models for industrial and infrastructure projects across the Netherlands and the EU.</p>
-                            <ul class="mini-stats"><li><strong>150+</strong> projects</li><li><strong>10+</strong> specialists led</li></ul>
-                            <span class="text-link">Read case studies <i class='bx bx-right-arrow-alt'></i></span>
-                        </div>
-                    </a>
-                    <a class="area-card reveal" href="projects.html#mls-dtm">
-                        <div class="area-img"><img src="images/work/mls-dtm-planimetric.jpg" alt="DTM planimetric drawing over mobile LiDAR point cloud" loading="lazy"></div>
-                        <div class="area-body">
-                            <span class="area-num">02</span>
-                            <h3>MLS Processing &amp; DTM Planimetrics</h3>
-                            <p>Mobile LiDAR data processed into NLCS-compliant DTM planimetric drawings for the Amsterdam Municipality.</p>
-                            <ul class="mini-stats"><li><strong>50+</strong> projects</li><li><strong>500,000+ m²</strong> mapped</li></ul>
-                            <span class="text-link">Read case study <i class='bx bx-right-arrow-alt'></i></span>
-                        </div>
-                    </a>
-                    <a class="area-card reveal" href="projects.html#documents">
-                        <div class="area-img"><img src="images/work/yuverta-drawing.jpg" alt="Revised technical floor plan drawing" loading="lazy"></div>
-                        <div class="area-body">
-                            <span class="area-num">03</span>
-                            <h3>Technical Document Management</h3>
-                            <p>As-built conditions turned into revised technical drawings and documents that facility managers can rely on.</p>
-                            <ul class="mini-stats"><li><strong>50,000+</strong> documents</li><li><strong>3</strong> major clients</li></ul>
-                            <span class="text-link">Read case studies <i class='bx bx-right-arrow-alt'></i></span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- EDUCATION -->
-        <section class="section section-tint" id="education">
-            <div class="container">
-                <div class="section-head">
-                    <p class="eyebrow">Education &amp; training</p>
-                    <h2>Education</h2>
-                </div>
-                <div class="edu-grid">
-                    <article class="edu-card reveal">
-                        <img src="images/Logo_KUET.svg" alt="KUET logo" class="edu-logo">
-                        <div>
-                            <span class="job-date">Feb 2018 – Aug 2023</span>
-                            <h3>B.Sc. in Building Engineering and Construction Management (BECM)</h3>
-                            <p class="job-org">Khulna University of Engineering &amp; Technology (KUET), Khulna, Bangladesh</p>
-                            <dl class="edu-facts">
-                                <div><dt>CGPA</dt><dd>3.28 / 4.00</dd></div>
-                                <div><dt>Last 60 credits</dt><dd>3.65 / 4.00</dd></div>
-                                <div><dt>Major</dt><dd>Architectural Engineering</dd></div>
-                            </dl>
-                        </div>
-                    </article>
-                    <article class="edu-card edu-card-sm reveal">
-                        <i class='bx bx-certification edu-icon'></i>
-                        <div>
-                            <span class="job-date">Jul 2026</span>
-                            <h3>Geospatial Survey Training</h3>
-                            <p class="muted">Four-day hands-on training in UAV, RTK GNSS, total station and GPS survey, including data processing.</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- SKILLS -->
-        <section class="section" id="skills">
-            <div class="container">
-                <div class="section-head">
-                    <p class="eyebrow">Toolkit</p>
-                    <h2>Technical skills</h2>
-                </div>
-                <div class="skills-grid">
-                    <div class="skill-group reveal">
-                        <h3><i class='bx bx-code-curly'></i> Programming &amp; scripting</h3>
-                        <ul class="tags"><li>Python</li><li>IfcOpenShell</li><li>Dynamo</li><li>FME</li><li>AutoLISP</li><li>JavaScript</li><li>HTML &amp; CSS</li></ul>
-                    </div>
-                    <div class="skill-group reveal">
-                        <h3><i class='bx bx-brain'></i> AI &amp; computer vision</h3>
-                        <ul class="tags"><li>YOLO</li><li>DINOv2</li><li>ResNet</li></ul>
-                    </div>
-                    <div class="skill-group reveal">
-                        <h3><i class='bx bx-radar'></i> Photogrammetry &amp; LiDAR</h3>
-                        <ul class="tags"><li>Terrasolid Suite</li><li>Agisoft Metashape</li><li>Trimble Inpho</li><li>Open3D</li></ul>
-                    </div>
-                    <div class="skill-group reveal">
-                        <h3><i class='bx bx-buildings'></i> BIM &amp; CAD</h3>
-                        <ul class="tags"><li>Revit</li><li>BlenderBIM</li><li>Navisworks</li><li>Stabicad</li><li>AutoCAD</li><li>MicroStation</li></ul>
-                    </div>
-                    <div class="skill-group reveal">
-                        <h3><i class='bx bx-analyse'></i> Analysis &amp; simulation</h3>
-                        <ul class="tags"><li>ANSYS Fluent</li><li>ETABS</li><li>Autodesk Robot</li></ul>
-                    </div>
-                    <div class="skill-group reveal">
-                        <h3><i class='bx bx-book-content'></i> Documentation</h3>
-                        <ul class="tags"><li>LaTeX</li><li>MS Office</li><li>Adobe InDesign</li></ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- HONORS & LEADERSHIP -->
-        <section class="section section-tint" id="honors">
-            <div class="container two-col">
-                <div>
-                    <p class="eyebrow">Recognition</p>
-                    <h2>Honors &amp; awards</h2>
-                    <ul class="list-dated">
-                        <li><span>2020</span><p><strong>1st Runner-Up, CAD Contest</strong>, BUILTECH FEST 4.0, KUET</p></li>
-                        <li><span>2020</span><p><strong>1st Runner-Up, Visual Rendition</strong>, BUILTECH FEST 4.0, KUET</p></li>
-                        <li><span>2019</span><p><strong>Technical Scholarship</strong>: awarded in first undergraduate year for ranking in the top half of the merit list</p></li>
-                        <li><span>2015</span><p><strong>Bangladesh Government Scholarship</strong> for outstanding performance in the SSC exam</p></li>
-                    </ul>
-                </div>
-                <div>
-                    <p class="eyebrow">Service</p>
-                    <h2>Leadership &amp; teaching</h2>
-                    <ul class="list-dated">
-                        <li><span>2020 – 2021</span><p><strong>Treasurer, BECM Technical Club (BTECK), KUET</strong>. Led Revit, AutoCAD and SketchUp workshops for 50+ students and managed all club finances and event budgets.</p></li>
-                        <li><span>2019 – 2023</span><p><strong>Private Tutor</strong>. Mentored 20+ Grade 12 students in Mathematics and Physics.</p></li>
-                        <li><span>2022 – 2023</span><p><strong>Independent project</strong>. Designed the complete architecture of a five-storey residential building, from 3D models and renders to full working drawings.</p></li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="section contact" id="contact">
-            <div class="container contact-inner reveal">
-                <p class="eyebrow">Get in touch</p>
-                <h2>Looking for a motivated graduate researcher?</h2>
-                <p class="muted">
-                    I'm applying for funded MS and PhD positions in BIM, reality capture, digital twins and construction
-                    automation. If your group has an opening or a project where my background fits, I'd be glad to hear
-                    from you. References are available on request.
+    <main id="main" class="wrap">
+        <section class="intro">
+            <div>
+                <h1>Arnob Adhikary</h1>
+                <p class="deck">BIM Coordinator at HawarIT Limited, applying for funded MS and PhD positions in BIM and reality capture.</p>
+                <p>
+                    My research uses computer vision on laser-scan data to recognise building assets, such as fire
+                    extinguishers and exit signs, and links each one to its inspection records in the as-built BIM model.
                 </p>
-                <div class="hero-actions center">
-                    <a href="mailto:adhi.arnob@gmail.com" class="btn btn-primary"><i class='bx bx-envelope'></i> adhi.arnob@gmail.com</a>
-                    <a href="downloads/Arnob_Adhikary_CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener"><i class='bx bx-file'></i> Curriculum Vitae</a>
-                </div>
-                <div class="social center">
-                    <a href="https://www.linkedin.com/in/arnob-adhikary-780625229/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://github.com/Arnob-Adhikary" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <p>
+                    At HawarIT (Netherlands / Bangladesh) I set up the company's Scan-to-BIM workflow and lead the teams
+                    that deliver it. I graduated in Building Engineering and Construction Management from KUET,
+                    Bangladesh, in 2023.
+                </p>
+                <div class="actions">
+                    <a class="btn" href="mailto:adhi.arnob@gmail.com">Email me</a>
+                    <a class="btn btn-outline" href="downloads/Arnob_Adhikary_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+                    <span class="links"><a class="plain" href="https://www.linkedin.com/in/arnob-adhikary-780625229/" target="_blank" rel="noopener">LinkedIn</a><a class="plain" href="https://github.com/Arnob-Adhikary" target="_blank" rel="noopener">GitHub</a></span>
                 </div>
             </div>
+            <figure class="intro-photo">
+                <img src="images/work/portrait.jpg" alt="Portrait of Arnob Adhikary">
+            </figure>
+            <dl class="stats">
+                <div><dt>170+</dt><dd>projects delivered</dd></div>
+                <div><dt>20+</dt><dd>specialists led</dd></div>
+                <div><dt>€280k+</dt><dd>a year won through proposals</dd></div>
+            </dl>
+        </section>
+
+        <section class="block" id="interests">
+            <h2>Research interests</h2>
+            <dl class="interests">
+                <dt>Methods</dt>
+                <dd>BIM, digital twins, LiDAR, UAV photogrammetry, computer vision, large language models, IoT, AR/VR</dd>
+                <dt>Applications</dt>
+                <dd>Facility management, construction safety, structural health monitoring, natural hazard monitoring, construction automation</dd>
+            </dl>
+        </section>
+
+        <section class="block" id="research">
+            <h2>Research <a class="go" href="research.html">More detail</a></h2>
+
+            <article class="item">
+                <h3>Automated Semantic Enrichment of As-Built BIM with Fire Safety Equipment: Linking Laser-Scan Detections to Inspection Schedules through Space Topology</h3>
+                <p class="meta"><em>Manuscript in preparation.</em> Independent research with two colleagues from BECM, KUET.</p>
+                <p>
+                    The framework detects fire-safety equipment in 360&deg; scan imagery, places it in the point cloud,
+                    and adds inspection-schedule data to the matching IFC objects. The work includes a new dataset, FSE-360,
+                    with 1,715 images in 12 classes. On buildings held out from training, instance segmentation reaches
+                    0.61 mask mAP50&ndash;95, and the classifiers for extinguisher type and exit-sign direction reach 99%
+                    and about 95% accuracy.
+                </p>
+            </article>
+
+            <article class="item">
+                <h3>Evaluation of Thermal Performance of a Wall-Integrated Evaporative Cooling System with Natural Ventilation in a Warm-Humid Climate</h3>
+                <p class="meta"><em>Undergraduate thesis, KUET.</em> Supervisor: Md Shahriar Hossain.</p>
+                <p>CFD simulation in ANSYS Fluent, checked against physical micro-models that I designed and built.</p>
+            </article>
+        </section>
+
+        <section class="band" id="work">
+            <h2>Selected projects</h2>
+            <article class="feature">
+                <div class="compare">
+                    <img src="images/work/sneek-compare-model.jpg" alt="BIM model of the Krusrak bridge">
+                    <img class="compare-top" src="images/work/sneek-compare-pointcloud.jpg" alt="Point cloud of the Krusrak bridge">
+                    <span class="compare-tag compare-tag-left">Point cloud</span>
+                    <span class="compare-tag compare-tag-right">BIM model</span>
+                    <span class="compare-handle" aria-hidden="true"></span>
+                    <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Slide to compare the point cloud with the BIM model">
+                </div>
+                <p class="media-note">Drag across the image to compare the point cloud with the model.</p>
+                <h3><a href="projects.html#sneek">Krusrak Bridge, Sneek</a></h3>
+                <p>As-built BIM of a twisted timber bridge, modelled to within 1 cm of the point cloud using a Dynamo workflow I wrote.</p>
+            </article>
+            <div class="pair">
+                <article>
+                    <a href="projects.html#cbc"><img src="images/work/cbc-bim-1.jpg" alt="BIM model of steel platforms and piping overlaid on a point cloud" loading="lazy"></a>
+                    <h3><a href="projects.html#cbc">Cosun Beet Company plant</a></h3>
+                    <p>LOD 300&ndash;400 models of a large Dutch sugar plant, including a workflow for LOD 400 steel structures.</p>
+                </article>
+                <article>
+                    <a href="projects.html#amsterdam"><img src="images/work/mls-dtm-planimetric.jpg" alt="Planimetric drawing over a mobile LiDAR point cloud" loading="lazy"></a>
+                    <h3><a href="projects.html#amsterdam">Amsterdam street mapping</a></h3>
+                    <p>Survey drawings of more than 500,000 m² of streets from mobile LiDAR, with quality checks automated in FME.</p>
+                </article>
+            </div>
+            <p class="band-foot"><a class="go" href="projects.html">See all project areas and case studies</a></p>
+        </section>
+
+        <section class="block" id="background">
+            <h2>Background <a class="go" href="cv.html">Full CV</a></h2>
+            <ol class="dated">
+                <li>
+                    <span class="when">2023 to now</span>
+                    <div class="what">
+                        <strong>BIM Coordinator, HawarIT Limited</strong>
+                        <p>Scan-to-BIM and terrain-mapping projects for clients in the Netherlands and the EU.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2018 to 2023</span>
+                    <div class="what">
+                        <strong>B.Sc. in Building Engineering and Construction Management, KUET</strong>
+                        <p>CGPA 3.28 / 4.00; 3.65 over the last 60 credits. Major in architectural engineering.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="block" id="contact">
+            <h2>Contact</h2>
+            <p>
+                Email is the best way to reach me: <a href="mailto:adhi.arnob@gmail.com">adhi.arnob@gmail.com</a>.
+                References are available on request, and a <a href="downloads/Arnob_Adhikary_CV.pdf" target="_blank" rel="noopener">PDF of my CV</a> is available to download.
+            </p>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container footer-inner">
+    <footer class="site-footer">
+        <div class="wrap">
             <p>&copy; <span id="year">2026</span> Arnob Adhikary</p>
-            <a href="#home" class="to-top" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
+            <p class="links"><a href="mailto:adhi.arnob@gmail.com">Email</a><a href="https://www.linkedin.com/in/arnob-adhikary-780625229/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Arnob-Adhikary" target="_blank" rel="noopener">GitHub</a></p>
         </div>
     </footer>
 
