@@ -8,13 +8,18 @@
     <meta name="description" content="Research by Arnob Adhikary on semantic enrichment of as-built BIM from laser scans and inspection records.">
     <meta property="og:title" content="Research | Arnob Adhikary">
     <meta property="og:description" content="Recognising fire-safety equipment in laser scans and linking it to inspection schedules in as-built BIM.">
-    <meta property="og:image" content="images/work/sneek-revit.jpg">
-    <meta name="theme-color" content="#8A1538">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238A1538'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+    <meta property="og:image" content="https://arnob-adhikary.github.io/Personal-Website/images/work/sneek-revit.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://arnob-adhikary.github.io/Personal-Website/research.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://arnob-adhikary.github.io/Personal-Website/research.html">
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#101214" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23C2361A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=5">
     <script src="analytics.js"></script>
 </head>
 
@@ -39,109 +44,131 @@
         </header>
 
         <section class="block" id="statement">
-            <h2>Research statement</h2>
-            <p>
-                Many buildings are now laser-scanned, and the scans are turned into BIM models. Those models record
-                geometry well, but they rarely say which objects are safety equipment, what type they are, or when they
-                were last inspected. Adding that information by hand takes a lot of expert time. I saw this on the
-                170+ Scan-to-BIM and mapping projects my team delivered.
-            </p>
-            <p>
-                I want to study how computer vision and language models can recognise building assets in scan data and
-                connect them to the documents that describe them, so that as-built models can be used for facility
-                management and safety. In graduate school I would like to extend this to construction safety, structural
-                health monitoring and natural hazard monitoring, where reality capture can be combined with IoT sensing.
-            </p>
+            <div class="rail"><h2>Research statement</h2></div>
+            <div class="sec">
+                <p>
+                    Many buildings are now laser-scanned, and the scans are turned into BIM models. Those models record
+                    geometry well, but they rarely say which objects are safety equipment, what type they are, or when they
+                    were last inspected. Adding that information by hand takes a lot of expert time. I saw this on the
+                    170+ Scan-to-BIM and mapping projects my team delivered.
+                </p>
+                <p>
+                    I want to study how computer vision and language models can recognise building assets in scan data and
+                    connect them to the documents that describe them, so that as-built models can be used for facility
+                    management and safety. In graduate school I would like to extend this to construction safety, structural
+                    health monitoring and natural hazard monitoring, where reality capture can be combined with IoT sensing.
+                </p>
+            </div>
         </section>
 
         <section class="block" id="current">
-            <h2>Current project</h2>
-            <article class="item">
-                <h3>Automated Semantic Enrichment of As-Built BIM with Fire Safety Equipment: Linking Laser-Scan Detections to Inspection Schedules through Space Topology</h3>
-                <p class="meta"><em>Manuscript in preparation.</em> Independent research with two colleagues from BECM, KUET.</p>
-                <p>
-                    I designed and lead a two-stage framework. The first stage detects fire-safety equipment in 360&deg;
-                    reality-capture imagery and locates it in the point cloud. The second extracts records from inspection
-                    schedules and adds them to the matching objects in the as-built IFC model.
-                </p>
+            <div class="rail"><h2>Current project</h2></div>
+            <div class="sec">
+                <article class="item">
+                    <h3>Automated Semantic Enrichment of As-Built BIM with Fire Safety Equipment: Linking Laser-Scan Detections to Inspection Schedules through Space Topology</h3>
+                    <p class="meta"><em>Manuscript in preparation.</em> Independent research with two colleagues from BECM, KUET.</p>
+                    <p class="item-links"><a class="go" href="https://github.com/Arnob-Adhikary/fse-scan2bim" target="_blank" rel="noopener">Code on GitHub</a></p>
+                    <p>
+                        I designed and lead a two-stage framework. The first stage detects fire-safety equipment in 360&deg;
+                        reality-capture imagery and locates it in the point cloud. The second extracts records from inspection
+                        schedules and adds them to the matching objects in the as-built IFC model.
+                    </p>
 
-                <figure class="figure">
-                    <div class="flow-lanes">
-                        <div class="lane">
-                            <p class="flow-label">From laser scans</p>
-                            <ol>
-                                <li><strong>Attribute-aware recognition</strong><span>Assets and their attributes in 360&deg; panoramas</span></li>
-                                <li><strong>3D semantic mapping</strong><span>Detections fused across scan stations</span></li>
-                            </ol>
+                    <figure class="figure">
+                        <div class="flow-lanes">
+                            <div class="lane">
+                                <p class="flow-label">From laser scans</p>
+                                <ol>
+                                    <li><strong>Attribute-aware recognition</strong><span>Assets and their attributes in 360&deg; panoramas</span></li>
+                                    <li><strong>3D semantic mapping</strong><span>Detections fused across scan stations</span></li>
+                                </ol>
+                            </div>
+                            <div class="lane">
+                                <p class="flow-label">From inspection schedules</p>
+                                <ol>
+                                    <li><strong>Schedule extraction</strong><span>Documents turned into structured records</span></li>
+                                </ol>
+                            </div>
                         </div>
-                        <div class="lane">
-                            <p class="flow-label">From inspection schedules</p>
-                            <ol>
-                                <li><strong>Schedule extraction</strong><span>Documents turned into structured records</span></li>
-                            </ol>
-                        </div>
-                    </div>
-                    <div class="flow-merge" aria-hidden="true"></div>
-                    <ol>
-                        <li><strong>Asset&ndash;record matching</strong><span>Through IfcSpace topology and graph matching</span></li>
-                        <li class="flow-final"><strong>Enriched as-built BIM</strong><span>IFC assets with provenance, plus a list for manual review</span></li>
-                    </ol>
-                    <figcaption>Figure 1. Simplified overview of the framework.</figcaption>
-                </figure>
+                        <div class="flow-merge" aria-hidden="true"></div>
+                        <ol>
+                            <li><strong>Asset&ndash;record matching</strong><span>Through IfcSpace topology and graph matching</span></li>
+                            <li class="flow-final"><strong>Enriched as-built BIM</strong><span>IFC assets with provenance, plus a list for manual review</span></li>
+                        </ol>
+                        <figcaption>Figure 1. Simplified overview of the framework.</figcaption>
+                    </figure>
 
-                <ul class="bullets">
-                    <li><strong>Dataset.</strong> Built FSE-360 (1,715 images, 2,234 instances, 12 classes) from 360&deg; video captured in 10+ Dutch buildings, and merged it with public datasets to add classes.</li>
-                    <li><strong>Detection.</strong> Trained YOLO26 segmentation models on a split held out by location, plus sub-classifiers for extinguisher type (DINOv2 probe) and exit-sign arrow direction (CNN), all evaluated with grouped cross-validation. On unseen buildings the segmentation reaches 0.61 mask mAP50&ndash;95; extinguisher-type accuracy is 99% and exit-sign direction accuracy about 95%.</li>
-                    <li><strong>Linking to schedules.</strong> Developing an LLM-based zero-shot extraction pipeline with an IFC-aligned schema, benchmarked on 30 real contractor inspection schedules, that links records to BIM objects through IfcSpace topology and bipartite graph matching.</li>
-                    <li><strong>Validation.</strong> Testing the full pipeline on a 137-station terrestrial laser scan of a hotel against a manually built point-level ground truth of 114 objects.</li>
-                </ul>
-                <p class="tools"><strong>Tools:</strong> Python, YOLO26, DINOv2, point-cloud processing, LLMs, graph matching, IFC</p>
-            </article>
+                    <ul class="bullets">
+                        <li><strong>Dataset.</strong> Built FSE-360 (1,715 images, 2,234 instances, 12 classes) from 360&deg; video captured in 10+ Dutch buildings, and merged it with public datasets to add classes.</li>
+                        <li><strong>Detection.</strong> Trained YOLO26 segmentation models on a split held out by location, plus sub-classifiers for extinguisher type (DINOv2 probe) and exit-sign arrow direction (YOLO26-cls), all evaluated with grouped cross-validation. Results are in Table 1.</li>
+                        <li><strong>Linking to schedules.</strong> Developing an LLM-based zero-shot extraction pipeline with an IFC-aligned schema, benchmarked on 30 real contractor inspection schedules, that links records to BIM objects through IfcSpace topology and bipartite graph matching.</li>
+                        <li><strong>Validation.</strong> Testing the full pipeline on a 137-station terrestrial laser scan of a hotel against a manually built point-level ground truth of 114 objects.</li>
+                    </ul>
+                    <table class="results">
+                        <caption>Table 1. Results on buildings held out from training</caption>
+                        <thead>
+                            <tr><th scope="col">Task</th><th scope="col" class="method">Model</th><th scope="col">Metric</th><th scope="col" class="num">Score</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Instance segmentation of fire-safety equipment</td><td class="method">YOLO26</td><td>Mask mAP50&ndash;95</td><td class="num">0.62</td></tr>
+                            <tr><td>Fire extinguisher type</td><td class="method">DINOv2 probe</td><td>Accuracy</td><td class="num">99.6%</td></tr>
+                            <tr><td>Exit-sign arrow direction</td><td class="method">YOLO26-cls</td><td>Accuracy</td><td class="num">97.9%</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="tools"><strong>Tools:</strong> Python, YOLO26, DINOv2, point-cloud processing, LLMs, graph matching, IFC</p>
+                </article>
+            </div>
         </section>
 
         <section class="block" id="publications">
-            <h2>Publications</h2>
-            <ul class="pubs">
-                <li>
-                    <strong>A. Adhikary</strong> and two co-authors. Automated Semantic Enrichment of As-Built BIM with
-                    Fire Safety Equipment: Linking Laser-Scan Detections to Inspection Schedules through Space Topology.
-                    <em>Manuscript in preparation.</em>
-                </li>
-            </ul>
+            <div class="rail"><h2>Publications</h2></div>
+            <div class="sec">
+                <ul class="pubs">
+                    <li>
+                        <strong>A. Adhikary</strong> and two co-authors. Automated Semantic Enrichment of As-Built BIM with
+                        Fire Safety Equipment: Linking Laser-Scan Detections to Inspection Schedules through Space Topology.
+                        <em>Manuscript in preparation.</em>
+                    </li>
+                </ul>
+            </div>
         </section>
 
         <section class="block" id="thesis">
-            <h2>Undergraduate thesis</h2>
-            <article class="item">
-                <h3>Evaluation of Thermal Performance of a Wall-Integrated Evaporative Cooling System with Natural Ventilation in a Warm-Humid Climate</h3>
-                <p class="meta"><em>B.Sc. thesis, KUET.</em> Supervisor: Md Shahriar Hossain.</p>
-                <p>
-                    I simulated airflow and heat transfer through a wall-integrated evaporative cooling system in ANSYS
-                    Fluent under a range of humidity and air-velocity conditions, then designed, built and tested physical
-                    micro-models to check the simulations. Cooling efficiency fell clearly as ambient relative humidity rose.
-                </p>
-                <p class="tools"><strong>Tools:</strong> ANSYS Fluent (CFD), experimental testing</p>
-            </article>
+            <div class="rail"><h2>Undergraduate thesis</h2></div>
+            <div class="sec">
+                <article class="item">
+                    <h3>Evaluation of Thermal Performance of a Wall-Integrated Evaporative Cooling System with Natural Ventilation in a Warm-Humid Climate</h3>
+                    <p class="meta"><em>B.Sc. thesis, KUET.</em> Supervisor: Md Shahriar Hossain.</p>
+                    <p>
+                        I simulated airflow and heat transfer through a wall-integrated evaporative cooling system in ANSYS
+                        Fluent under a range of humidity and air-velocity conditions, then designed, built and tested physical
+                        micro-models to check the simulations. Cooling efficiency fell clearly as ambient relative humidity rose.
+                    </p>
+                    <p class="tools"><strong>Tools:</strong> ANSYS Fluent (CFD), experimental testing</p>
+                </article>
+            </div>
         </section>
 
         <section class="block" id="practice">
-            <h2>Related industry work</h2>
-            <p>
-                Some of my industry projects raised the same questions, for example reconstructing a twisted timber
-                bridge from its point cloud to 1 cm accuracy, and automating quality checks for survey drawings made from
-                mobile LiDAR. They are described on the <a href="projects.html">projects page</a>.
-            </p>
+            <div class="rail"><h2>Related industry work</h2></div>
+            <div class="sec">
+                <p>
+                    Some of my industry projects raised the same questions, for example reconstructing a twisted timber
+                    bridge from its point cloud to 1 cm accuracy, and automating quality checks for survey drawings made from
+                    mobile LiDAR. They are described on the <a href="projects.html">projects page</a>.
+                </p>
+            </div>
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="wrap">
-            <p>&copy; <span id="year">2026</span> Arnob Adhikary</p>
+            <p>&copy; <span id="year">2026</span> Arnob Adhikary<span class="updated" hidden></span></p>
             <p class="links"><a href="mailto:adhi.arnob@gmail.com">Email</a><a href="https://www.linkedin.com/in/arnob-adhikary-780625229/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Arnob-Adhikary" target="_blank" rel="noopener">GitHub</a></p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
 </body>
 
 </html>
